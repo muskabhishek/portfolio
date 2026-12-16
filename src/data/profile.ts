@@ -12,7 +12,7 @@ export const profile = {
   github: "https://github.com/muskabhishek",
   githubHandle: "muskabhishek",
   linkedin: "https://www.linkedin.com/in/abhishek-tripathi-5a8144225",
-  resume: "/Abhishek.pdf",
+  resume: "/Abhishek_Resume.pdf",
   openTo: "Open to SOC, Security & AI internships",
 };
 
