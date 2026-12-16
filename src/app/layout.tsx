@@ -20,7 +20,7 @@ const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: `${profile.name} — Cybersecurity & SOC Portfolio`,
+  title: `${profile.name} — SOC, Security Automation & AI Portfolio`,
   description: profile.intro,
   keywords: [
     "Abhishek Tripathi",
@@ -29,12 +29,16 @@ export const metadata: Metadata = {
     "Threat Detection",
     "MITRE ATT&CK",
     "Security Automation",
+    "AI Engineering",
+    "RAG",
+    "FastAPI",
+    "React",
     "Python",
     "University of Delhi",
   ],
   authors: [{ name: profile.name, url: profile.github }],
   openGraph: {
-    title: `${profile.name} — Cybersecurity & SOC Portfolio`,
+    title: `${profile.name} — SOC, Security Automation & AI Portfolio`,
     description: profile.intro,
     type: "website",
     images: [{ url: "/images/headshot.jpeg", width: 960, height: 1280, alt: profile.name }],

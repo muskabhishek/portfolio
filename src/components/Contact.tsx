@@ -39,14 +39,14 @@ export function Contact() {
       <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr]">
         <Reveal>
           <p className="font-mono text-xs font-medium uppercase tracking-[0.2em] text-accent">
-            Let&apos;s work together
+            Contact
           </p>
           <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
-            Have a role, project or CTF team in mind?
+            Get in touch
           </h2>
           <p className="mt-5 leading-relaxed text-muted">
-            I&apos;m looking for SOC and security analyst internships and I&apos;m always happy to talk detection
-            engineering, automation or AI for security. My inbox is open.
+            I&apos;m looking for internships in SOC operations, security automation, or practical AI engineering. Feel
+            free to reach out by email or LinkedIn.
           </p>
 
           <div className="card mt-8 flex items-center gap-4 p-4">

@@ -11,7 +11,7 @@ function CodeCard() {
   return (
     <div className="w-[17.5rem] rounded-xl border border-white/10 bg-code/95 p-4 font-mono text-[11.5px] leading-relaxed shadow-2xl shadow-black/40 backdrop-blur sm:w-[19rem]">
       <div className="mb-3 flex items-center justify-between">
-        <span className="text-slate-400">{"</>"} analyst.ts</span>
+        <span className="text-slate-400">{"</>"} profile.ts</span>
         <span className="flex gap-1.5">
           <span className="size-2 rounded-full bg-rose-400/80" />
           <span className="size-2 rounded-full bg-amber-300/80" />
@@ -19,18 +19,16 @@ function CodeCard() {
         </span>
       </div>
       <pre className="whitespace-pre-wrap">
-        <span className="text-violet-400">const</span> <span className={p}>analyst</span>{" "}
+        <span className="text-violet-400">const</span> <span className={p}>abhishek</span>{" "}
         <span className="text-slate-500">=</span> <span className={p}>{"{"}</span>
         {"\n  "}
-        <span className={k}>name</span>: <span className={s}>&quot;Abhishek&quot;</span>,
-        {"\n  "}
         <span className={k}>focus</span>: [<span className={s}>&quot;SOC&quot;</span>,{" "}
-        <span className={s}>&quot;Threat Hunting&quot;</span>],
+        <span className={s}>&quot;AI Systems&quot;</span>],
         {"\n  "}
         <span className={k}>stack</span>: [<span className={s}>&quot;Python&quot;</span>,{" "}
-        <span className={s}>&quot;SPL&quot;</span>, <span className={s}>&quot;KQL&quot;</span>],
+        <span className={s}>&quot;FastAPI&quot;</span>, <span className={s}>&quot;SPL&quot;</span>],
         {"\n  "}
-        <span className={k}>mission</span>: <span className={s}>&quot;Detect early, respond fast&quot;</span>
+        <span className={k}>base</span>: <span className={s}>&quot;Delhi, India&quot;</span>
         {"\n"}
         <span className={p}>{"};"}</span>
       </pre>
@@ -62,9 +60,11 @@ export function Hero() {
             <h1 className="mt-6 text-4xl font-bold tracking-tight sm:text-6xl">
               Hi, I&apos;m <span className="text-gradient">{profile.firstName}</span>
             </h1>
-            <p className="mt-3 text-2xl font-semibold tracking-tight text-foreground/90 sm:text-4xl">
-              {profile.tagline}
-            </p>
+            {profile.tagline && (
+              <p className="mt-3 text-2xl font-semibold tracking-tight text-foreground/90 sm:text-4xl">
+                {profile.tagline}
+              </p>
+            )}
           </Reveal>
 
           <Reveal delay={0.1}>

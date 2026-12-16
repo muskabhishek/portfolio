@@ -193,15 +193,33 @@ function ProjectDialog({ project, onClose }: { project: Project | null; onClose:
               <TechList tech={project.tech} />
             </div>
 
-            {project.repo && (
-              <a
-                href={project.repo}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-7 inline-flex items-center gap-2 rounded-lg bg-gradient-accent px-4 py-2.5 text-sm font-medium text-white"
-              >
-                <SiGithub className="size-4" /> View on GitHub
-              </a>
+            {(project.repo || project.demo) && (
+              <div className="mt-7 flex flex-wrap gap-3">
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-lg bg-gradient-accent px-4 py-2.5 text-sm font-medium text-white"
+                  >
+                    Live Demo <ArrowUpRight className="size-4" />
+                  </a>
+                )}
+                {project.repo && (
+                  <a
+                    href={project.repo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium ${
+                      project.demo
+                        ? "border border-border bg-surface-2 text-foreground hover:border-accent/50 hover:text-accent"
+                        : "bg-gradient-accent text-white"
+                    }`}
+                  >
+                    <SiGithub className="size-4" /> View on GitHub
+                  </a>
+                )}
+              </div>
             )}
           </div>
         </div>
@@ -213,13 +231,25 @@ function ProjectDialog({ project, onClose }: { project: Project | null; onClose:
 function CardActions({ project, onOpen }: { project: Project; onOpen: () => void }) {
   return (
     <div className="mt-auto flex items-center justify-between gap-3 pt-5">
-      <button
-        type="button"
-        onClick={onOpen}
-        className="-my-2 inline-flex items-center gap-1.5 py-2 text-sm font-medium text-accent hover:underline"
-      >
-        Case study <ArrowUpRight className="size-4" />
-      </button>
+      <div className="flex items-center gap-4">
+        <button
+          type="button"
+          onClick={onOpen}
+          className="-my-2 inline-flex items-center gap-1.5 py-2 text-sm font-medium text-accent hover:underline"
+        >
+          Case study <ArrowUpRight className="size-4" />
+        </button>
+        {project.demo && (
+          <a
+            href={project.demo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="-my-2 inline-flex items-center gap-1 py-2 text-sm font-medium text-muted transition hover:text-foreground"
+          >
+            Live demo <ArrowUpRight className="size-3.5" />
+          </a>
+        )}
+      </div>
       {project.repo && (
         <a
           href={project.repo}
@@ -241,9 +271,9 @@ export function Projects() {
   return (
     <Section id="projects" className="border-y border-border bg-surface-2/40">
       <SectionHeading
-        eyebrow="Featured projects"
-        title="Things I've built and tested on real data"
-        description="Every number below comes from an actual run, not a mock-up."
+        eyebrow="Projects"
+        title="Selected projects"
+        description="Hands-on work across security monitoring, RAG systems, and data analysis."
       />
 
       <div className="mt-14 space-y-8">

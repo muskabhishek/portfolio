@@ -18,9 +18,9 @@ export function Skills() {
   return (
     <Section id="skills">
       <SectionHeading
-        eyebrow="My skills"
-        title="What I bring to a security team"
-        description="Blue-team fundamentals backed by the engineering skills to automate them."
+        eyebrow="Skills"
+        title="Technical skills"
+        description="Tools and technologies I use across security and AI projects."
       />
       <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {skillGroups.map((group, i) => {

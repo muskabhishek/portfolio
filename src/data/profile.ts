@@ -3,17 +3,17 @@
 export const profile = {
   name: "Abhishek Tripathi",
   firstName: "Abhishek",
-  role: "Cybersecurity · SOC · Security Automation",
-  tagline: "I detect threats and automate defence.",
+  role: "SOC Operations · Security Automation · AI Engineering",
+  tagline: "",
   intro:
-    "MSc Informatics student at the University of Delhi building a career in cybersecurity — focused on SOC operations, threat detection, and Python-driven security automation, with a strong edge in AI-assisted workflows.",
+    "MSc Informatics student at the University of Delhi with hands-on experience building AI-powered applications using Python, FastAPI, React, RAG, and local LLMs, alongside SOC triage and data analysis apps.",
   location: "Delhi, India",
   email: "abhishektripathi1xd@gmail.com",
   github: "https://github.com/muskabhishek",
   githubHandle: "muskabhishek",
   linkedin: "https://www.linkedin.com/in/abhishek-tripathi-5a8144225",
-  resume: "/resume.pdf",
-  openTo: "Open to SOC / Security Analyst internships",
+  resume: "/Abhishek.pdf",
+  openTo: "Open to SOC, Security & AI internships",
 };
 
 export const navLinks = [
@@ -26,10 +26,10 @@ export const navLinks = [
 ] as const;
 
 export const about = {
-  heading: "Turning raw logs into clear, actionable security decisions",
+  heading: "SOC operations, security automation, and practical AI",
   paragraphs: [
-    "I'm a first-year MSc Informatics student at the Institute of Informatics and Communication, University of Delhi South Campus, with a BSc (Hons.) in Electronics Science behind me.",
-    "My focus is the blue team: log analysis, threat hunting, OSINT and detection engineering mapped to MITRE ATT&CK. I like building tools that make an analyst's day faster — parsers, detection rules, triage playbooks — and I bring AI/ML experience to automate the boring parts without hiding the evidence.",
+    "I'm a first-year MSc Informatics student at the Institute of Informatics and Communication (IIC), University of Delhi South Campus, with a BSc (Hons.) in Electronics Science from Acharya Narendra Dev College.",
+    "My work spans SOC operations, security automation, and practical AI engineering — building SOC triage platforms, RAG assistants with FastAPI and React, and explainable data analysis apps.",
   ],
 };
 
@@ -55,63 +55,83 @@ export const skillGroups: SkillGroup[] = [
       "SOC Operations",
       "Security Monitoring",
       "Log Analysis",
-      "Threat Hunting",
+      "Threat Detection & Hunting",
       "OSINT",
       "Ethical Hacking",
       "MITRE ATT&CK",
-      "EDR (Endpoint Detection & Response)",
-    ],
-  },
-  {
-    title: "Security & Automation",
-    icon: "bot",
-    items: [
-      "Python Automation",
+      "EDR",
       "SIEM Concepts",
-      "Splunk SPL",
-      "Sentinel KQL",
       "Brute-Force Detection",
-      "Security Scripting",
     ],
   },
   {
-    title: "Systems & Networking",
-    icon: "network",
-    items: ["Linux", "Windows", "Networking Fundamentals", "Nmap", "Wireshark", "Scapy"],
-  },
-  {
-    title: "Programming",
-    icon: "code",
-    items: ["Python", "SQL", "HTML", "CSS", "JavaScript", "TypeScript"],
-  },
-  {
-    title: "AI / Data",
+    title: "AI / ML",
     icon: "brain",
     items: [
       "Machine Learning",
       "Generative AI",
+      "LLMs",
       "RAG",
       "Hybrid Search (BM25 + Embeddings)",
+      "BGE-M3",
       "ChromaDB",
-      "Ollama",
       "LangChain",
-      "Pandas",
+      "Ollama",
     ],
   },
   {
-    title: "Development & Tools",
+    title: "Development",
     icon: "layers",
+    items: ["FastAPI", "REST APIs", "React", "Tailwind CSS", "Server-Sent Events (SSE)", "SQLite", "n8n"],
+  },
+  {
+    title: "Data & Documents",
+    icon: "code",
     items: [
-      "FastAPI",
-      "React",
-      "Tailwind CSS",
-      "SQLite",
-      "Git / GitHub",
-      "REST APIs",
-      "n8n",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "scikit-learn",
+      "PyMuPDF",
+      "PDF Extraction",
+      "OCR Workflows",
+      "Data Evaluation",
+    ],
+  },
+  {
+    title: "Systems & Security Tools",
+    icon: "network",
+    items: [
+      "Linux",
+      "Windows",
+      "Networking Fundamentals",
+      "Nmap",
       "Kali Linux",
-      "Jupyter",
+      "Wireshark",
+      "Scapy",
+      "Splunk SPL",
+      "Sentinel KQL",
+      "Python Security Automation",
+    ],
+  },
+  {
+    title: "Programming & Tools",
+    icon: "wrench",
+    items: [
+      "Python",
+      "SQL",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Git",
+      "GitHub",
+      "Jupyter Notebook",
       "VS Code",
+      "Kaggle",
+      "Cloudflare Tunnel",
+      "Microsoft Excel",
+      "Docker",
     ],
   },
 ];
@@ -138,6 +158,7 @@ export type Project = {
   metrics: { value: string; label: string }[];
   tech: string[];
   repo?: string;
+  demo?: string;
   badge?: string;
 };
 
@@ -153,10 +174,10 @@ export const projects: Project[] = [
       { src: "/images/soc-overview.png", alt: "SOC Analyst overview dashboard with traffic, severity and MITRE charts" },
     ],
     highlights: [
-      "19 detection rules mapped to MITRE ATT&CK — brute force, password spraying, privilege escalation, encoded PowerShell, port scans, C2 beaconing, DNS tunnelling and remote shells.",
-      "Validated on real attack data: an internet-facing server's SSH log (86,839 lines → 236 alerts, 0 on internal IPs) and 13 public PCAPs (4 of 7 attacks detected, 0 of 6 benign captures flagged). Real traffic exposed a false positive and log-parsing gaps — both fixed.",
-      "Case workflow with True/False Positive verdicts, audit trail, MTTA/MTTR and false-positive rate per rule, plus cross-source attacker correlation and 19 triage playbooks with a 5W worksheet.",
-      "Detections also written in Splunk SPL and Microsoft Sentinel KQL; every network alert carries a Wireshark display filter; a local LLM (Ollama) drafts incident reports with invented-IP checks.",
+      "Built a SOC L1 triage platform ingesting Linux SSH logs, Windows Security events and Wireshark packet captures, with 19 MITRE ATT&CK-mapped rules (brute force, password spraying, privilege escalation, encoded PowerShell, port scans, C2 beaconing, DNS tunnelling, remote shells).",
+      "Validated on an internet-facing server's SSH log (86,839 lines, 236 alerts, none on internal IPs) and 13 public PCAPs (4 of 7 attack captures detected, 0 of 6 benign captures flagged); fixed a false positive and log-parsing gaps exposed by real traffic.",
+      "Built case workflows with true/false-positive verdicts, audit trails, MTTA/MTTR and per-rule false-positive rate, cross-source attacker correlation, and 19 triage playbooks with a 5W worksheet that pre-fills evidence and drafts closing comments.",
+      "Wrote detections in Splunk SPL and Microsoft Sentinel KQL, added Wireshark display filters to network alerts, local LLM incident-report drafting with invented-IP checks, and 25 automated tests in GitHub Actions.",
     ],
     metrics: [
       { value: "19", label: "MITRE rules" },
@@ -167,7 +188,7 @@ export const projects: Project[] = [
       "Python",
       "Pandas",
       "Scapy",
-      "Wireshark",
+      "Wireshark/PCAP",
       "MITRE ATT&CK",
       "Splunk SPL",
       "Sentinel KQL",
@@ -178,7 +199,7 @@ export const projects: Project[] = [
       "GitHub Actions",
     ],
     repo: "https://github.com/muskabhishek/soc-ai-analyst",
-    badge: "Flagship",
+    badge: "Personal Project",
   },
   {
     slug: "eduastra",
@@ -191,10 +212,11 @@ export const projects: Project[] = [
       { src: "/images/eduastra-2.jpeg", alt: "EduAstra step-by-step answer with KaTeX maths rendering" },
     ],
     highlights: [
-      "Hybrid retrieval (BGE-M3 dense + BM25) reaching 92.9% top-3 accuracy vs 85.7% dense-only and 82.1% BM25-only on a 28-question test set.",
-      "Automatic cloud-to-local LLM failover (Kaggle T4 GPU via Cloudflare tunnel → local Qwen2.5-3B) with health checks and mid-stream recovery, at zero API cost.",
-      "Page-routing PDF extraction pipeline (prose, maths, scanned and handwritten pages with vision OCR) raising usable page coverage from ~17% to 37.8%.",
-      "React + FastAPI app with streamed answers (SSE), KaTeX maths, source citations, chat history and dark mode.",
+      "Co-built a hybrid-retrieval RAG system (BGE-M3 dense + BM25) over NCERT textbooks, previous-year papers and CBSE marking schemes, generating board-exam answers scaled to 2, 5 and 10 marks.",
+      "Achieved 92.9% top-3 retrieval accuracy on a 28-question test set, against 85.7% for dense-only and 82.1% for BM25-only retrieval.",
+      "Implemented cloud-to-local LLM failover (Kaggle T4 GPU via Cloudflare Tunnel to local Qwen2.5-3B) with health checks and mid-stream recovery, avoiding API costs.",
+      "Built a page-routing PDF extraction pipeline (prose, maths, scanned and handwritten pages with vision OCR), raising usable English page coverage from about 17% to 37.8%.",
+      "Developed a React + FastAPI web app with streamed answers (SSE), KaTeX maths rendering, source citations and chat history.",
     ],
     metrics: [
       { value: "92.9%", label: "top-3 accuracy" },
@@ -202,7 +224,28 @@ export const projects: Project[] = [
       { value: "2/5/10", label: "mark formats" },
     ],
     tech: ["Python", "FastAPI", "React", "ChromaDB", "BGE-M3", "BM25", "Ollama", "Qwen2.5", "PyMuPDF", "Kaggle GPU"],
-    badge: "Team Project",
+    badge: "Team Project · ANDC",
+  },
+  {
+    slug: "tidyscope",
+    title: "Tidyscope",
+    subtitle: "Explainable Data Analysis App",
+    summary:
+      "Turns a CSV or Excel upload into reviewable data cleaning, ranked insights, baseline ML models, and plain-English Q&A with the pandas and SQL code behind every answer.",
+    images: [],
+    highlights: [
+      "Built an app that turns a CSV/Excel upload into reviewable data cleaning, ranked insights, baseline ML models and plain-English Q&A with the pandas and SQL code behind each answer, using transparent rules instead of an LLM.",
+      "Added leakage detection, duplicate-aware cross-validation, exports (PowerPoint, Jupyter, HTML/PDF) and 172 backend tests.",
+    ],
+    metrics: [
+      { value: "172", label: "backend tests" },
+      { value: "4", label: "export formats" },
+      { value: "No LLM", label: "transparent rules" },
+    ],
+    tech: ["Python", "pandas", "scikit-learn", "SciPy", "FastAPI", "React", "TypeScript", "Docker", "GitHub Actions"],
+    repo: "https://github.com/muskabhishek/tidyscope",
+    demo: "https://tidyscope.onrender.com/#/",
+    badge: "Personal Project",
   },
 ];
 
@@ -228,6 +271,11 @@ export const education = [
 
 export const credentials = [
   { kind: "Certification", title: "Introduction to Generative AI", org: "Google Cloud Skills Boost" },
+  {
+    kind: "Coursework",
+    title: "Machine Learning Specialization",
+    org: "Andrew Ng (DeepLearning.AI) · Self-study, YouTube playlist",
+  },
   { kind: "Membership", title: "Member, SPIE", org: "International Society for Optics and Photonics" },
   { kind: "Achievement", title: "Bronze Medal", org: "Olympiad" },
 ];

@@ -34,7 +34,7 @@ export function About() {
           </div>
           <div className="absolute -top-4 -left-4 rounded-xl border border-border bg-surface px-3 py-2 font-mono text-[11px] shadow-lg">
             <span className="text-accent">$</span> whoami
-            <p className="text-muted">blue-team · builder</p>
+            <p className="text-muted">soc · python · ai</p>
           </div>
         </Reveal>
 

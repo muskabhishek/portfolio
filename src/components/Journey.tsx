@@ -1,18 +1,23 @@
-import { Award, BadgeCheck, GraduationCap, Users } from "lucide-react";
+import { Award, BadgeCheck, BookOpen, GraduationCap, Users } from "lucide-react";
 import { credentials, education } from "@/data/profile";
 import { Reveal } from "./ui/Reveal";
 import { Section } from "./ui/Section";
 import { SectionHeading } from "./ui/SectionHeading";
 
-const credentialIcons = { Certification: BadgeCheck, Membership: Users, Achievement: Award } as const;
+const credentialIcons = {
+  Certification: BadgeCheck,
+  Coursework: BookOpen,
+  Membership: Users,
+  Achievement: Award,
+} as const;
 
 export function Journey() {
   return (
     <Section id="journey">
       <SectionHeading
-        eyebrow="Journey"
+        eyebrow="Background"
         title="Education & credentials"
-        description="From electronics to informatics, always closer to how systems really work."
+        description="Academic background, coursework, certifications, and achievements."
       />
 
       <div className="mt-14 grid gap-10 lg:grid-cols-[1.3fr_1fr]">
